@@ -1,0 +1,9 @@
+2025-08-05 14:27:05,633 - [WARNING] - (main.py).user_interaction  Неверный ввод  - ""
+2025-08-05 14:27:05,633 - [WARNING] - (main.py).user_interaction  Неверный ввод  - ""
+2025-08-05 14:27:05,633 - [WARNING] - (main.py).user_interaction  Неверный ввод  - ""
+2025-08-05 14:27:05,633 - [WARNING] - (main.py).user_interaction  Неверный ввод  - ""
+2025-08-05 14:32:49,997 - [ERROR] - (external_API.py).__get_vacancies  <MagicMock name='get().reason' id='4394361456'>
+2025-08-05 14:33:00,275 - [INFO] - (file_handler.py).validate_data  Передача пустых данных в Json
+2025-08-05 14:33:00,276 - [INFO] - (file_handler.py).validate_file_name  Присвоено имя "/Users/ekaterinazaharova/Kursovaya2/data/default_name_050825_143300.json"
+2025-08-05 14:33:03,190 - [INFO] - (file_handler.py).validate_data  Передача пустых данных в Json
+2025-08-05 14:33:03,190 - [INFO] - (file_handler.py).validate_file_name  Присвоено имя "/Users/ekaterinazaharova/Kursovaya2/data/default_name_050825_143303.json"
